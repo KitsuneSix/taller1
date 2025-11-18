@@ -1,0 +1,163 @@
+/* === ESTILO GENERAL === */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #eef2f5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === ENCABEZADO Y PIE DE PÁGINA === */
+header, footer {
+  background: linear-gradient(90deg, #1e1e2f, #3c3c5c);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* === NAVEGACIÓN === */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #4CAF50;
+  border-radius: 6px;
+  color: #fff;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+main {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* === CAJAS DE TEXTO === */
+section.caja {
+  background-color: #fdfdfd;
+  border-left: 6px solid #4CAF50;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+section.caja:hover {
+  transform: translateY(-4px);
+}
+
+section.caja h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+section.caja p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* === FORMULARIOS Y BOTONES === */
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 250px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* === RESULTADOS === */
+p[id^="resultado"] {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* === RESPONSIVIDAD === */
+@media screen and (max-width: 768px) {
+  main {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  section.caja {
+    padding: 20px;
+  }
+
+  section.caja h2 {
+    font-size: 20px;
+  }
+
+  section.caja p {
+    font-size: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  nav a {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  input {
+    max-width: 100%;
+  }
+}

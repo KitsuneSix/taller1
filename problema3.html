@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 3 - Pendiente entre dos puntos</title>
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <header>
+    <h1>Taller 1: Interfaces Interactivas con JavaScript</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema1.html">Problema 1</a></li>
+        <li><a href="problema2.html">Problema 2</a></li>
+        <li><a href="problema3.html">Problema 3</a></li>
+        <li><a href="problema4.html">Problema 4</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="caja">
+      <h2>Problema 3: Pendiente entre dos puntos</h2>
+      <p>
+        La pendiente de una recta que pasa por dos puntos se calcula como:
+        <br><strong>m = (y2 - y1) / (x2 - x1)</strong>
+      </p>
+      <label>X1: <input type="number" id="x1" placeholder="Ejemplo: 2"></label>
+      <label>Y1: <input type="number" id="y1" placeholder="Ejemplo: 3"></label>
+      <label>X2: <input type="number" id="x2" placeholder="Ejemplo: 5"></label>
+      <label>Y2: <input type="number" id="y2" placeholder="Ejemplo: 7"></label>
+      <button onclick="calcularPendiente()">Calcular pendiente</button>
+      <p id="resultado3"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy;  Jorge Osorio - 2025</p>
+  </footer>
+  <script src="js/script3.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

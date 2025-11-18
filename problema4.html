@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4 - Estado del clima</title>
+     <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+    <h1>Taller 1: Interfaces Interactivas con JavaScript</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema1.html">Problema 1</a></li>
+        <li><a href="problema2.html">Problema 2</a></li>
+        <li><a href="problema3.html">Problema 3</a></li>
+        <li><a href="problema4.html">Problema 4</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="caja">
+      <h2>Problema 4: Estado del clima</h2>
+      <p>
+        El programa determina el estado del clima según la temperatura y la humedad relativa:
+        <ul>
+          <li>Temperatura &lt; 10℃ → Clima frío</li>
+          <li>10℃ a 25℃ y humedad &lt; 60% → Clima templado y seco</li>
+          <li>10℃ a 25℃ y humedad ≥ 60% → Clima templado y húmedo</li>
+          <li>26℃ a 35℃ → Clima cálido</li>
+          <li>&gt; 35℃ → Clima caluroso extremo</li>
+          <li>Otros valores → Fuera de rango</li>
+        </ul>
+      </p>
+      <label>Temperatura (℃): <input type="number" id="temp" placeholder="Ejemplo: 22"></label>
+      <label>Humedad (%): <input type="number" id="humedad" placeholder="Ejemplo: 55"></label>
+      <button onclick="determinarClima()">Determinar clima</button>
+
+      <p id="resultado4"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; Jorge Osorio - 2025</p>
+  </footer>
+  <script src="js/script4.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
